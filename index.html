@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZENITH ENERGY | 당신의 에너지를 깨우세요</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">ZENITH</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" data-i18n="nav_home">홈페이지</a></li>
+            <li><a href="#products" data-i18n="nav_products">제품</a></li>
+            <li><a href="#story" data-i18n="nav_story">스토리</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">문의</a></li>
+        </ul>
+        
+        <div style="display: flex; gap: 20px; align-items: center;">
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="setLanguage('ko')">KO</button>
+                <span style="opacity: 0.3; font-size: 0.8rem;">|</span>
+                <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+            </div>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="athlete_banner_1777624656988.png" alt="Athlete Drinking Energy Drink">
+        </div>
+        <div class="hero-content animate-fade-up">
+            <h1 data-i18n="hero_title">UNLEASH YOUR<br><span style="color: var(--primary);">ULTIMATE POWER</span></h1>
+            <p data-i18n="hero_subtitle">천연 카페인과 타우린의 완벽한 조화. <br>단 한 캔으로 당신의 한계를 뛰어넘으세요.</p>
+            <div class="hero-btns">
+                <button class="btn-primary" data-i18n="hero_btn">지금 시작하기</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="section-title">
+            <h2 data-i18n="benefits_title">WHY ZENITH?</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card glass">
+                <div class="benefit-icon"><i class="fas fa-brain"></i></div>
+                <h3 data-i18n="benefit1_title">집중력 강화</h3>
+                <p data-i18n="benefit1_desc">고도의 집중력이 필요한 순간, 뇌의 활성화를 도와 최상의 판단력을 유지하게 합니다.</p>
+            </div>
+            <div class="benefit-card glass">
+                <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+                <h3 data-i18n="benefit2_title">지구력 향상</h3>
+                <p data-i18n="benefit2_desc">아드레날린 분비를 촉진하고 지방 연산을 도와 근육에 지속적인 에너지를 공급합니다.</p>
+            </div>
+            <div class="benefit-card glass">
+                <div class="benefit-icon"><i class="fas fa-battery-full"></i></div>
+                <h3 data-i18n="benefit3_title">빠른 회복</h3>
+                <p data-i18n="benefit3_desc">BCAA와 비타민 B군이 함유되어 격렬한 운동 후 근육 피로를 빠르게 해소합니다.</p>
+            </div>
+            <div class="benefit-card glass">
+                <div class="benefit-icon"><i class="fas fa-fire"></i></div>
+                <h3 data-i18n="benefit4_title">폭발적 에너지</h3>
+                <p data-i18n="benefit4_desc">단시간에 폭발적인 힘이 필요한 운동 선수들을 위해 설계된 강력한 포뮬러입니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-title">
+            <h2 data-i18n="products_title">CHOOSE YOUR FLAVOR</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card glass">
+                <img src="energy_drink_lime_1777624702384.png" alt="Neon Lime" class="product-img">
+                <h3 data-i18n="prod1_title">NEON LIME</h3>
+                <p class="product-desc" data-i18n="prod1_desc">입안 가득 퍼지는 상큼한 라임과 시트러스의 강렬한 스파크.</p>
+                <button class="btn-cart" data-i18n="cart_btn">카트에 담기</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card glass">
+                <img src="energy_drink_berry_1777624732749.png" alt="Midnight Berry" class="product-img">
+                <h3 data-i18n="prod2_title">MIDNIGHT BERRY</h3>
+                <p class="product-desc" data-i18n="prod2_desc">야생 베리의 깊은 달콤함과 은은한 향이 어우러진 매혹적인 맛.</p>
+                <button class="btn-cart" data-i18n="cart_btn">카트에 담기</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card glass">
+                <img src="energy_drink_lime_1777624702384.png" alt="Electric Orange" class="product-img" style="filter: hue-rotate(300deg);">
+                <h3 data-i18n="prod3_title">ELECTRIC ORANGE</h3>
+                <p class="product-desc" data-i18n="prod3_desc">강렬한 햇살을 머금은 만다린 오렌지의 활기찬 에너지.</p>
+                <button class="btn-cart" data-i18n="cart_btn">카트에 담기</button>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card glass">
+                <img src="energy_drink_berry_1777624732749.png" alt="Cosmic Grape" class="product-img" style="filter: hue-rotate(45deg);">
+                <h3 data-i18n="prod4_title">COSMIC GRAPE</h3>
+                <p class="product-desc" data-i18n="prod4_desc">은하계를 담은 듯한 신비롭고 진한 프리미엄 포도 맛.</p>
+                <button class="btn-cart" data-i18n="cart_btn">카트에 담기</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story" id="story">
+        <div class="section-title">
+            <h2 data-i18n="story_title">OUR STORY</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="story-container glass">
+            <div class="story-text">
+                <p data-i18n="story_p1">에너지 드링크의 역사는 단순한 음료의 탄생이 아닌, '한계를 극복하려는 인간의 열망'에서 시작되었습니다. 제2차 세계대전 직후, 지친 노동자들의 피로를 회복시키기 위해 일본에서 시작된 기능성 토닉은 현대에 이르러 전 세계인의 라이프스타일을 바꾸어 놓았습니다.</p>
+                <p data-i18n="story_p2">우리는 질문했습니다. "왜 에너지는 항상 인위적이어야 하는가?" <br> ZENITH는 건강한 에너지의 공존을 꿈꾸며 탄생했습니다. 과도한 당분을 줄이고, 자연에서 온 카페인과 인체에 필수적인 아미노산을 조합하여 운동 선수뿐만 아니라 열정적으로 살아가는 모든 이들을 위한 프리미엄 에너지를 완성했습니다.</p>
+                <p data-i18n="story_p3">오늘의 당신이 어제보다 더 멀리 갈 수 있도록, ZENITH가 당신의 곁에서 불꽃을 지펴드리겠습니다.</p>
+            </div>
+            <img src="athlete_banner_1777624656988.png" alt="Zenith Brand" style="width: 100%; height: 300px; object-fit: cover; border-radius: 20px; opacity: 0.5;">
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <div class="logo">ZENITH</div>
+        <div class="footer-contact">
+            <p data-i18n="contact_text">제품 및 대량 구매 문의</p>
+            <p class="phone-number">010-xxxx-xxxx</p>
+            <p>email: info@zenithenergy.com</p>
+        </div>
+        <div class="social-links">
+            <a href="#" style="color: white; font-size: 1.5rem; margin: 0 15px;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="color: white; font-size: 1.5rem; margin: 0 15px;"><i class="fab fa-facebook"></i></a>
+            <a href="#" style="color: white; font-size: 1.5rem; margin: 0 15px;"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 ZENITH ENERGY. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
